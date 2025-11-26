@@ -1,0 +1,117 @@
+[
+	{
+		"project": "Hardwareplace",
+		"url": "https://hardwareplace.com.ng",
+		"repo": "Private",
+		"descriptionTitle": "B2C e-commerce solution for electronic components",
+		"description": "with elegant solutions for payment and shipping options.",
+		"images": [
+			{ "key": "hardwareplace", "hover": "right", "h": "800", "w": "1200", "url": "/img/hardwareplace.jpg" }
+		],
+		"stack": [
+			{ "key": "php", "name": "PHP", "type": "devicon" },
+			{ "key": "mysql", "name": "mySQL", "type": "devicon" },
+			{ "key": "wordpress", "name": "WordPress", "type": "devicon" },
+			{ "key": "woocommerce", "name": "WooCommerce", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "jquery", "name": "jQuery", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" }
+		]
+	},
+	{
+		"project": "DKNA Server",
+		"url": "#",
+		"repo": "Private",
+		"descriptionTitle": "Enterprise server management solution",
+		"description": "providing robust and secure server infrastructure for businesses.",
+		"images": [
+			{ "key": "dkna-server", "hover": "left", "h": "800", "w": "1200", "url": "/img/dkna server.jpg" }
+		],
+		"stack": [
+			{ "key": "linux", "name": "Linux", "type": "devicon" },
+			{ "key": "nginx", "name": "Nginx", "type": "devicon" },
+			{ "key": "docker", "name": "Docker", "type": "devicon" },
+			{ "key": "aws", "name": "AWS", "type": "devicon" },
+			{ "key": "git", "name": "Git", "type": "devicon" },
+			{ "key": "bash", "name": "Bash", "type": "devicon" }
+		]
+	},
+	{
+		"project": "Ethnahcol",
+		"url": "https://ethnahcol.org.ng",
+		"repo": "Private",
+		"descriptionTitle": "Educational platform",
+		"description": "delivering quality learning experiences through innovative technology.",
+		"images": [
+			{ "key": "ethnahcol", "hover": "right", "h": "800", "w": "1200", "url": "/img/ethnahcol.jpg" }
+		],
+		"stack": [
+			{ "key": "react", "name": "React", "type": "devicon" },
+			{ "key": "nodejs", "name": "Node.js", "type": "devicon" },
+			{ "key": "mongodb", "name": "MongoDB", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" },
+			{ "key": "sass", "name": "SCSS", "type": "devicon" }
+		]
+	},
+	{
+		"project": "FERD FX",
+		"url": "https://ferdfx.com",
+		"repo": "Private",
+		"descriptionTitle": "Forex training platform",
+		"description": "Helping traders improve their forex trading skills through interactive learning experiences.",
+		"images": [
+			{ "key": "ferdfx", "hover": "left", "h": "800", "w": "1200", "url": "/img/ferdfx.jpg" }
+		],
+		"stack": [
+			{ "key": "react", "name": "React", "type": "devicon" },
+			{ "key": "nodejs", "name": "Node.js", "type": "devicon" },
+			{ "key": "mongodb", "name": "MongoDB", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" },
+			{ "key": "sass", "name": "SCSS", "type": "devicon" },
+			{ "key": "git", "name": "Git", "type": "devicon" }
+		]
+	},
+	{
+		"project": "Founders Friday",
+		"url": "https://founders-friday-puce.vercel.app/",
+		"repo": "Private",
+		"descriptionTitle": "Networking event platform",
+		"description": "connecting entrepreneurs and innovators in a collaborative environment.",
+		"images": [
+			{ "key": "founders-friday", "hover": "right", "h": "800", "w": "1200", "url": "/img/founders friday.jpg" }
+		],
+		"stack": [
+			{ "key": "wordpress", "name": "WordPress", "type": "devicon" },
+			{ "key": "php", "name": "PHP", "type": "devicon" },
+			{ "key": "mysql", "name": "MySQL", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" }
+		]
+	},
+	{
+		"project": "Lifeforte",
+		"url": "https://lifeforte.org.ng",
+		"repo": "Private",
+		"descriptionTitle": "Loan management system",
+		"description": "keeping track of loan records, payments, savings and overdrafts, by ensuring effective and scalable LMS system for Lifeforte",
+		"images": [
+			{ "key": "lifeforte", "hover": "left", "h": "800", "w": "1200", "url": "/img/lifeforte.jpg" }
+		],
+		"stack": [
+			{ "key": "react", "name": "React", "type": "devicon" },
+			{ "key": "nodejs", "name": "Node.js", "type": "devicon" },
+			{ "key": "mongodb", "name": "MongoDB", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" },
+			{ "key": "sass", "name": "SCSS", "type": "devicon" },
+			{ "key": "git", "name": "Git", "type": "devicon" }
+		]
+	}
+]

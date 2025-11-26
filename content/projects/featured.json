@@ -29,12 +29,14 @@
 			{ "key": "dkna-server", "hover": "left", "h": "800", "w": "1200", "url": "/img/dkna server.jpg" }
 		],
 		"stack": [
-			{ "key": "linux", "name": "Linux", "type": "devicon" },
-			{ "key": "nginx", "name": "Nginx", "type": "devicon" },
-			{ "key": "docker", "name": "Docker", "type": "devicon" },
-			{ "key": "aws", "name": "AWS", "type": "devicon" },
-			{ "key": "git", "name": "Git", "type": "devicon" },
-			{ "key": "bash", "name": "Bash", "type": "devicon" }
+			{ "key": "php", "name": "PHP", "type": "devicon" },
+			{ "key": "mysql", "name": "mySQL", "type": "devicon" },
+			{ "key": "wordpress", "name": "WordPress", "type": "devicon" },
+			{ "key": "woocommerce", "name": "WooCommerce", "type": "devicon" },
+			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
+			{ "key": "jquery", "name": "jQuery", "type": "devicon" },
+			{ "key": "html5", "name": "HTML5", "type": "devicon" },
+			{ "key": "css3", "name": "CSS3", "type": "devicon" }
 		]
 	},
 	{
@@ -47,9 +49,6 @@
 			{ "key": "ethnahcol", "hover": "right", "h": "800", "w": "1200", "url": "/img/ethnahcol.jpg" }
 		],
 		"stack": [
-			{ "key": "react", "name": "React", "type": "devicon" },
-			{ "key": "nodejs", "name": "Node.js", "type": "devicon" },
-			{ "key": "mongodb", "name": "MongoDB", "type": "devicon" },
 			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
 			{ "key": "html5", "name": "HTML5", "type": "devicon" },
 			{ "key": "css3", "name": "CSS3", "type": "devicon" },
@@ -67,8 +66,6 @@
 		],
 		"stack": [
 			{ "key": "react", "name": "React", "type": "devicon" },
-			{ "key": "nodejs", "name": "Node.js", "type": "devicon" },
-			{ "key": "mongodb", "name": "MongoDB", "type": "devicon" },
 			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
 			{ "key": "html5", "name": "HTML5", "type": "devicon" },
 			{ "key": "css3", "name": "CSS3", "type": "devicon" },
@@ -86,12 +83,12 @@
 			{ "key": "founders-friday", "hover": "right", "h": "800", "w": "1200", "url": "/img/founders friday.jpg" }
 		],
 		"stack": [
-			{ "key": "wordpress", "name": "WordPress", "type": "devicon" },
-			{ "key": "php", "name": "PHP", "type": "devicon" },
-			{ "key": "mysql", "name": "MySQL", "type": "devicon" },
+			{ "key": "react", "name": "React", "type": "devicon" },
 			{ "key": "javascript", "name": "JavaScript", "type": "devicon" },
 			{ "key": "html5", "name": "HTML5", "type": "devicon" },
-			{ "key": "css3", "name": "CSS3", "type": "devicon" }
+			{ "key": "css3", "name": "CSS3", "type": "devicon" },
+			{ "key": "sass", "name": "SCSS", "type": "devicon" },
+			{ "key": "git", "name": "Git", "type": "devicon" }
 		]
 	},
 	{

@@ -20,7 +20,7 @@
   "buttons": {
     "primary": {
       "title": "Contact Me",
-      "url": "",
+      "url": "/#contact",
       "leaveSite": false
     },
     "secondary": {

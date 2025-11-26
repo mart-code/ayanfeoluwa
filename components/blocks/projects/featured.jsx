@@ -27,6 +27,7 @@ export default function FeaturedProject({ content }, index) {
 
 	return (
 		<m.section 	
+		id='projects'
 			key={index}
 			className={css.project} 
 			//framer-motion

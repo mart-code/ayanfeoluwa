@@ -16,8 +16,32 @@ export default function Document() {
 				<link rel="manifest" href="/favicon/site.webmanifest" />
 				<link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#5bbad5" />
 				<meta name="msapplication-TileColor" content="#da532c" />
-				<title>Martcode</title>
+				
+				{/* Primary Meta Tags */}
+				<title>Martcode - Web Development & Business Solutions</title>
+				<meta name="title" content="Martcode - Web Development & Business Solutions" />
+				<meta name="description" content="Professional web development services and business solutions. Specializing in creating modern, responsive, and high-performance websites and applications." />
+				<meta name="keywords" content="web development, business solutions, frontend development, React, Next.js, JavaScript, portfolio" />
+				<meta name="author" content="Martcode" />
+				<meta name="robots" content="index, follow" />
 				<meta name="theme-color" content="#ffffff" />
+
+				{/* Open Graph / Facebook */}
+				<meta property="og:type" content="website" />
+				<meta property="og:url" content="https://martcode.dev/" />
+				<meta property="og:title" content="Martcode - Web Development & Business Solutions" />
+				<meta property="og:description" content="Professional web development services and business solutions. Specializing in creating modern, responsive, and high-performance websites and applications." />
+				<meta property="og:image" content="/img/og-image.jpg" />
+
+				{/* Twitter */}
+				<meta property="twitter:card" content="summary_large_image" />
+				<meta property="twitter:url" content="https://martcode.dev/" />
+				<meta property="twitter:title" content="Martcode - Web Development & Business Solutions" />
+				<meta property="twitter:description" content="Professional web development services and business solutions. Specializing in creating modern, responsive, and high-performance websites and applications." />
+				<meta property="twitter:image" content="/img/og-image.jpg" />
+
+				{/* Canonical URL */}
+				<link rel="canonical" href="https://martcode.dev/" />
 			</Head>
 			<body>
 				<Main />

@@ -28,7 +28,7 @@ export default function Contact() {
         setSubmitStatus({ success: null, message: 'Sending message...' });
 
         try {
-            const response = await fetch('https://formsubmit.co/ajax/aamadewoyin@gmail.com', {
+            const response = await fetch('https://formsubmit.co/ajax/56c23fd243e367bbb2e359b6463dd709', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
